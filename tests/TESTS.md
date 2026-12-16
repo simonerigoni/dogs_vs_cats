@@ -16,7 +16,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_config.py`: the default configuration and the printed constants.
 - `tests/test_image_helpers.py`: the default and custom command line arguments, checking that the file extension matches the file signature, accepting a valid PNG and rejecting a bad extension or payload, removing every file from a folder, and saving and encoding an image.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
