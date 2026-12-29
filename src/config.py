@@ -7,6 +7,7 @@ import os
 
 from dotenv import load_dotenv
 
+PROJECT_NAME = "dogs_vs_cats"
 DATA_FOLDER = "data/"
 KAGGLE_FOLDER = DATA_FOLDER + "kaggle/train/"
 GCP_FOLDER = DATA_FOLDER + "gcp/"
@@ -45,6 +46,7 @@ MODEL_ID = os.getenv("MODEL_ID")
 
 if __name__ == "__main__":
     print("Config")
+    print(f"{PROJECT_NAME = }")
     print(f"{DATA_FOLDER = }")
     print(f"{KAGGLE_FOLDER = }")
     print(f"{GCP_FOLDER = }")

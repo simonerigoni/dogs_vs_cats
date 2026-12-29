@@ -8,6 +8,7 @@ from src import config
 
 
 def test_config_defaults():
+    assert config.PROJECT_NAME == "dogs_vs_cats"
     assert config.DATA_FOLDER == "data/"
     assert config.KAGGLE_FOLDER.endswith("kaggle/train/")
     assert config.GCP_FOLDER.endswith("gcp/")
@@ -18,6 +19,7 @@ def test_config_defaults():
 
 # Printed by `python -m src.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "KAGGLE_FOLDER",
     "GCP_FOLDER",
