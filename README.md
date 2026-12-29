@@ -13,6 +13,10 @@ This project uses Python 3.15 and the most important packages are:
 - [Google Cloud](https://pypi.org/project/google-cloud/)
 - [dash](https://plot.ly/dash/)
 
+## Data
+
+Have a look at the `data` folder and its [DATA.md](data/DATA.md) file.
+
 ## Local configuration
 
 To set up a local environment and install all dependencies, run `uv sync` from the project folder.
@@ -26,20 +30,19 @@ uv run pre-commit run --all-files
 uv run pytest
 ```
 
+## Code Quality
+
+Code quality is maintained through automated checks and linting using pre-commit.
+
 Pre-commit is a framework for managing and maintaining multi-language pre-commit hooks. A pre-commit hook is a script that runs before a commit operation in a version control system. This allows to shift left code quality checks and remediations. You can change the hooks by updating the file `.pre-commit-config.yaml`.
 
 To trigger the pre-commit hooks without an actual commit you can run `pre-commit run --all-files -v`.
 
-It is also possible to run the individual tools manually:
+It is also possible to run manually the individual tools:
 
 - `uv run ruff check --fix`
 - `uv run ruff format .`
 - `uv run pyright .`
-
-
-## Data
-
-Have a look at the `data` folder and its [DATA.md](data/DATA.md) file.
 
 ## Testing
 
@@ -77,4 +80,4 @@ Have a look at [LICENSE.md](LICENSE.md) and many thanks to [Kaggle](https://www.
 
 ## Outro
 
-I hope this repository was interesting and thank you for taking the time to check it out. On my Medium you can find a more in depth [story](https://medium.com/@simone-rigoni01/classify-dogs-and-cats-with-google-automl-2ae6eac64117) and on my Blogspot you can find the same [post](https://simonerigoni01.blogspot.com/) in Italian. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
+I hope this repository was interesting and thank you for taking the time to check it out. On Medium you can find a [story](https://medium.com/@simone-rigoni01/classify-dogs-and-cats-with-google-automl-2ae6eac64117) about it. Let me know if you have any question and if you like the content that I create feel free to [buy me a coffee](https://www.buymeacoffee.com/simonerigoni).
